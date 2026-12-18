@@ -1,0 +1,548 @@
+{
+  "version": "3.1.0",
+  "categories": {
+    "exploit": {
+      "label": "Exploit Arsenal",
+      "icon": "🎯",
+      "color": "#ef2929",
+      "dir": "tools/exploit"
+    },
+    "osint": {
+      "label": "OSINT Hub",
+      "icon": "🔎",
+      "color": "#4fc1ff",
+      "dir": "tools/osint"
+    },
+    "utility": {
+      "label": "Utility & Plugins",
+      "icon": "🧩",
+      "color": "#8ae234",
+      "dir": "tools/utility"
+    }
+  },
+  "tools": [
+    {
+      "id": "autopentestx",
+      "name": "AutoPentestX",
+      "category": "exploit",
+      "sub": "framework",
+      "pkg": "https://github.com/Gowtham-Darkseid/AutoPentestX.git",
+      "repo": "https://github.com/Gowtham-Darkseid/AutoPentestX.git",
+      "installType": "git",
+      "uiMode": "batch",
+      "cmd": "python3 tools/exploit/autopentestx/main.py",
+      "desc": "Automated penetration testing & vulnerability reporting toolkit (MIT)"
+    },
+    {
+      "id": "nmap",
+      "name": "Nmap",
+      "category": "exploit",
+      "sub": "network-scan",
+      "pkg": "nmap",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "nmap",
+      "desc": "Network discovery, port & service vulnerability scanner",
+      "presets": [
+        {
+          "name": "Quick",
+          "args": "-F -T4"
+        },
+        {
+          "name": "Service",
+          "args": "-sV -T4"
+        },
+        {
+          "name": "OS + Script",
+          "args": "-sV -sC -O"
+        }
+      ]
+    },
+    {
+      "id": "msfconsole",
+      "name": "Metasploit",
+      "category": "exploit",
+      "sub": "framework",
+      "pkg": "metasploit-framework",
+      "installType": "msf",
+      "uiMode": "interactive",
+      "cmd": "msfconsole",
+      "desc": "Metasploit Framework interactive exploitation console"
+    },
+    {
+      "id": "airgeddon",
+      "name": "Airgeddon",
+      "category": "exploit",
+      "sub": "wireless",
+      "pkg": "airgeddon",
+      "repo": "https://github.com/v1s1t0r1sh3r3/airgeddon.git",
+      "installType": "git",
+      "uiMode": "interactive",
+      "cmd": "bash tools/exploit/airgeddon/airgeddon.sh",
+      "desc": "Multi-use Wi-Fi auditing TUI framework"
+    },
+    {
+      "id": "aircrack-ng",
+      "name": "Aircrack-ng",
+      "category": "exploit",
+      "sub": "wireless",
+      "pkg": "aircrack-ng",
+      "installType": "apt",
+      "uiMode": "interactive",
+      "cmd": "aircrack-ng",
+      "desc": "Wi-Fi WEP/WPA auditing & packet capture suite"
+    },
+    {
+      "id": "sqlmap",
+      "name": "SQLmap",
+      "category": "exploit",
+      "sub": "web-exploit",
+      "pkg": "sqlmap",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "sqlmap",
+      "desc": "Automated SQL injection detection & database testing",
+      "presets": [
+        {
+          "name": "Basic",
+          "args": "--batch --banner -u"
+        },
+        {
+          "name": "DBS",
+          "args": "--batch --dbs -u"
+        }
+      ]
+    },
+    {
+      "id": "nikto",
+      "name": "Nikto",
+      "category": "exploit",
+      "sub": "web-exploit",
+      "pkg": "nikto",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "nikto",
+      "desc": "Web server misconfiguration & outdated software scanner",
+      "presets": [
+        {
+          "name": "Scan Host",
+          "args": "-h"
+        }
+      ]
+    },
+    {
+      "id": "gobuster",
+      "name": "Gobuster",
+      "category": "exploit",
+      "sub": "web-exploit",
+      "pkg": "gobuster",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "gobuster",
+      "desc": "Fast directory, DNS & vhost brute-force enumerator",
+      "presets": [
+        {
+          "name": "Dir Mode",
+          "args": "dir -w /usr/share/wordlists/dirb/common.txt -u"
+        }
+      ]
+    },
+    {
+      "id": "ffuf",
+      "name": "ffuf",
+      "category": "exploit",
+      "sub": "web-exploit",
+      "pkg": "ffuf",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "ffuf",
+      "desc": "Fast web fuzzer for directory & parameter discovery"
+    },
+    {
+      "id": "hydra",
+      "name": "Hydra",
+      "category": "exploit",
+      "sub": "brute-force",
+      "pkg": "hydra",
+      "installType": "apt",
+      "uiMode": "interactive",
+      "cmd": "hydra",
+      "desc": "Network logon authentication testing tool"
+    },
+    {
+      "id": "nuclei",
+      "name": "Nuclei",
+      "category": "exploit",
+      "sub": "vuln-scan",
+      "pkg": "nuclei",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "nuclei",
+      "desc": "Template-based vulnerability scanner"
+    },
+    {
+      "id": "john",
+      "name": "John the Ripper",
+      "category": "exploit",
+      "sub": "password-audit",
+      "pkg": "john",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "john",
+      "desc": "Password hash auditing tool"
+    },
+    {
+      "id": "hashcat",
+      "name": "Hashcat",
+      "category": "exploit",
+      "sub": "password-audit",
+      "pkg": "hashcat",
+      "installType": "apt",
+      "uiMode": "interactive",
+      "cmd": "hashcat",
+      "desc": "GPU-accelerated password recovery & hash auditor"
+    },
+    {
+      "id": "tshark",
+      "name": "Tshark",
+      "category": "exploit",
+      "sub": "network-scan",
+      "pkg": "tshark",
+      "installType": "apt",
+      "uiMode": "interactive",
+      "cmd": "tshark",
+      "desc": "Wireshark CLI network protocol analyzer"
+    },
+    {
+      "id": "searchsploit",
+      "name": "SearchSploit",
+      "category": "exploit",
+      "sub": "framework",
+      "pkg": "exploitdb",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "searchsploit",
+      "desc": "Local Exploit-DB vulnerability reference CLI"
+    },
+    {
+      "id": "responder",
+      "name": "Responder",
+      "category": "exploit",
+      "sub": "internal",
+      "pkg": "responder",
+      "installType": "apt",
+      "uiMode": "interactive",
+      "cmd": "responder",
+      "desc": "LLMNR/NBT-NS/mDNS poisoner for authorized internal labs"
+    },
+    {
+      "id": "user-scanner",
+      "name": "User Scanner",
+      "category": "osint",
+      "sub": "footprint",
+      "pkg": "user-scanner[mcp]",
+      "repo": "https://github.com/kaifcodec/user-scanner.git",
+      "installType": "pip",
+      "uiMode": "batch",
+      "cmd": "user-scanner",
+      "desc": "2-in-1 Email & Username OSINT suite with MCP support (MIT)"
+    },
+    {
+      "id": "impacket",
+      "name": "Impacket",
+      "category": "exploit",
+      "sub": "internal",
+      "pkg": "python3-impacket",
+      "installType": "apt",
+      "uiMode": "interactive",
+      "cmd": "impacket-smbserver",
+      "desc": "Python classes for working with network protocols"
+    },
+    {
+      "id": "spiderfoot",
+      "name": "SpiderFoot-NG",
+      "category": "osint",
+      "sub": "footprint",
+      "pkg": "spiderfoot",
+      "installType": "builtin",
+      "uiMode": "batch",
+      "cmd": "spiderfoot",
+      "desc": "Automated passive OSINT correlation & recon"
+    },
+    {
+      "id": "phonehunter",
+      "name": "PhoneHunter",
+      "category": "osint",
+      "sub": "phone",
+      "pkg": "phonenumbers",
+      "installType": "builtin",
+      "uiMode": "batch",
+      "cmd": "phonehunter",
+      "desc": "Phone number E.164, carrier & public recon"
+    },
+    {
+      "id": "geosleuth",
+      "name": "Geo-Sleuth",
+      "category": "osint",
+      "sub": "geo",
+      "pkg": "geopy",
+      "installType": "builtin",
+      "uiMode": "batch",
+      "cmd": "geosleuth",
+      "desc": "Photo geolocation (ExifTool + AI Vision + OSM)"
+    },
+    {
+      "id": "exiftool",
+      "name": "ExifTool",
+      "category": "osint",
+      "sub": "metadata",
+      "pkg": "libimage-exiftool-perl",
+      "installType": "builtin",
+      "uiMode": "batch",
+      "cmd": "exiftool",
+      "desc": "Inspect or strip EXIF/GPS/XMP metadata"
+    },
+    {
+      "id": "subfinder",
+      "name": "Subfinder",
+      "category": "osint",
+      "sub": "recon",
+      "pkg": "subfinder",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "subfinder",
+      "desc": "Fast passive subdomain enumeration tool"
+    },
+    {
+      "id": "amass",
+      "name": "Amass",
+      "category": "osint",
+      "sub": "recon",
+      "pkg": "amass",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "amass",
+      "desc": "In-depth attack surface & external asset discovery"
+    },
+    {
+      "id": "sherlock",
+      "name": "Sherlock",
+      "category": "osint",
+      "sub": "footprint",
+      "pkg": "sherlock-project",
+      "installType": "pip",
+      "uiMode": "batch",
+      "cmd": "sherlock",
+      "desc": "Hunt down social media accounts by username"
+    },
+    {
+      "id": "maigret",
+      "name": "Maigret",
+      "category": "osint",
+      "sub": "footprint",
+      "pkg": "maigret",
+      "installType": "pip",
+      "uiMode": "batch",
+      "cmd": "maigret",
+      "desc": "Collect a dossier on a person by username"
+    },
+    {
+      "id": "theharvester",
+      "name": "theHarvester",
+      "category": "osint",
+      "sub": "recon",
+      "pkg": "theharvester",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "theHarvester",
+      "desc": "E-mail, subdomain and host discovery"
+    },
+    {
+      "id": "holehe",
+      "name": "Holehe",
+      "category": "osint",
+      "sub": "footprint",
+      "pkg": "holehe",
+      "installType": "pip",
+      "uiMode": "batch",
+      "cmd": "holehe",
+      "desc": "Check if an email is attached to public accounts"
+    },
+    {
+      "id": "omniget",
+      "name": "OmniGet MCP",
+      "category": "osint",
+      "sub": "mcp",
+      "pkg": "yt-dlp",
+      "installType": "builtin",
+      "uiMode": "batch",
+      "cmd": "omniget",
+      "desc": "OmniGet Local MCP bridge (127.0.0.1:47720)"
+    },
+    {
+      "id": "mcp",
+      "name": "MCP Client",
+      "category": "osint",
+      "sub": "mcp",
+      "pkg": "mcp",
+      "installType": "builtin",
+      "uiMode": "batch",
+      "cmd": "mcp",
+      "desc": "Generic Model Context Protocol client"
+    },
+    {
+      "id": "pc_monitor",
+      "name": "PC Monitor",
+      "category": "utility",
+      "sub": "system",
+      "pkg": "pc_monitor",
+      "installType": "builtin",
+      "uiMode": "batch",
+      "cmd": "plugin run pc_monitor",
+      "desc": "Real-time OS, CPU, Python, Disk & local IP monitor"
+    },
+    {
+      "id": "http_probe",
+      "name": "HTTP Probe",
+      "category": "utility",
+      "sub": "network-util",
+      "pkg": "http_probe",
+      "installType": "builtin",
+      "uiMode": "batch",
+      "cmd": "plugin run http_probe",
+      "desc": "Inspect HTTP status, headers & TLS/CSP"
+    },
+    {
+      "id": "port_check",
+      "name": "Port Check",
+      "category": "utility",
+      "sub": "network-util",
+      "pkg": "port_check",
+      "installType": "builtin",
+      "uiMode": "batch",
+      "cmd": "plugin run port_check",
+      "desc": "Safe TCP port reachability check"
+    },
+    {
+      "id": "hash_calc",
+      "name": "Hash Calc",
+      "category": "utility",
+      "sub": "crypto",
+      "pkg": "hash_calc",
+      "installType": "builtin",
+      "uiMode": "batch",
+      "cmd": "plugin run hash_calc",
+      "desc": "Calculate MD5, SHA1, SHA256 for text or file"
+    },
+    {
+      "id": "rg",
+      "name": "ripgrep",
+      "category": "utility",
+      "sub": "dev",
+      "pkg": "ripgrep",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "rg",
+      "desc": "Ultra-fast recursive regex search"
+    },
+    {
+      "id": "fd",
+      "name": "fd-find",
+      "category": "utility",
+      "sub": "dev",
+      "pkg": "fd-find",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "fdfind",
+      "desc": "Simple, fast and user-friendly alternative to find"
+    },
+    {
+      "id": "jq",
+      "name": "jq",
+      "category": "utility",
+      "sub": "dev",
+      "pkg": "jq",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "jq",
+      "desc": "Command-line JSON processor"
+    },
+    {
+      "id": "yq",
+      "name": "yq",
+      "category": "utility",
+      "sub": "dev",
+      "pkg": "yq",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "yq",
+      "desc": "Command-line YAML/JSON processor"
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg",
+      "category": "utility",
+      "sub": "media",
+      "pkg": "ffmpeg",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "ffmpeg",
+      "desc": "Audio/video conversion and inspection"
+    },
+    {
+      "id": "yt-dlp",
+      "name": "yt-dlp",
+      "category": "utility",
+      "sub": "media",
+      "pkg": "yt-dlp",
+      "installType": "pip",
+      "uiMode": "batch",
+      "cmd": "yt-dlp",
+      "desc": "Feature-rich media downloader CLI"
+    },
+    {
+      "id": "htop",
+      "name": "htop",
+      "category": "utility",
+      "sub": "system",
+      "pkg": "htop",
+      "installType": "apt",
+      "uiMode": "interactive",
+      "cmd": "htop",
+      "desc": "Interactive Linux process & resource monitor"
+    },
+    {
+      "id": "tmux",
+      "name": "tmux",
+      "category": "utility",
+      "sub": "system",
+      "pkg": "tmux",
+      "installType": "apt",
+      "uiMode": "interactive",
+      "cmd": "tmux",
+      "desc": "Terminal multiplexer"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "utility",
+      "sub": "dev",
+      "pkg": "git",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "git",
+      "desc": "Distributed version control system"
+    },
+    {
+      "id": "curl",
+      "name": "cURL",
+      "category": "utility",
+      "sub": "network-util",
+      "pkg": "curl",
+      "installType": "apt",
+      "uiMode": "batch",
+      "cmd": "curl",
+      "desc": "Command line tool for transferring data with URLs"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+pillow>=10.0.0
+exifread>=3.0.0
+geopy>=2.4.0
+phonenumbers>=8.13.0
+requests>=2.31.0
+dnspython>=2.6.0
+yt-dlp>=2024.1.0
+mcp>=1.0.0
+pywebview>=5.0.0
+pywinpty>=2.0.13; sys_platform == "win32"

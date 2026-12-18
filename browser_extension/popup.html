@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>TerminalX Companion</title>
+  <style>
+    body { margin: 0; width: 290px; background: #180614; color: #f3f4f6; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; padding: 14px; }
+    .hdr { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .logo { width: 28px; height: 28px; border-radius: 8px; background: #300a24; border: 1px solid rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; color: #8ae234; font-family: monospace; font-weight: 700; font-size: 12px; }
+    .title { font-size: 13px; font-weight: 700; }
+    .sub { font-size: 11px; color: #9ca3af; }
+    .card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 10px; padding: 10px; margin-bottom: 10px; font-size: 12px; }
+    .row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+    .row:last-child { margin-bottom: 0; }
+    .ok { color: #8ae234; font-weight: 700; }
+    .warn { color: #fce94f; font-weight: 700; }
+    .btn { width: 100%; border: none; border-radius: 8px; padding: 9px 12px; background: #e95420; color: #fff; font-weight: 700; font-size: 12px; cursor: pointer; }
+    .btn:hover { background: #d44717; }
+  </style>
+</head>
+<body>
+  <div class="hdr">
+    <div class="logo">&gt;_</div>
+    <div>
+      <div class="title">TerminalX Companion</div>
+      <div class="sub">Localhost PC Bridge &amp; Auto-Auth</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="row"><span>Localhost (7788)</span><span id="bridge-status" class="warn">Mengecek...</span></div>
+    <div class="row"><span>Akun Google</span><span id="google-email" style="color:#729fcf;max-width:155px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">—</span></div>
+  </div>
+  <button id="open-btn" class="btn">Buka TerminalX (127.0.0.1:7788)</button>
+  <script src="popup.js"></script>
+</body>
+</html>

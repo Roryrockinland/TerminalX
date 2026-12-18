@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "TerminalX PC & Gemini Auto-Auth Companion",
+  "version": "1.2.0",
+  "description": "Menghubungkan TerminalX lokal (127.0.0.1:7788) dengan profil akun Google browser tanpa login ulang dan cek status PC Bridge.",
+  "permissions": [
+    "identity",
+    "identity.email",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:7788/*",
+    "http://localhost:7788/*"
+  ],
+  "action": {
+    "default_title": "TerminalX Companion",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://127.0.0.1:7788/*",
+        "http://localhost:7788/*",
+        "file:///*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
