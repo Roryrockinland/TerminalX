@@ -5,8 +5,11 @@
 ### Hybrid AI Cybersecurity, OSINT & Live Linux PTY Web Workspace
 
 <p>
-  <a href="https://github.com/roryrockinland/TerminalX/releases"><img src="https://img.shields.io/badge/Version-v3.1.0-00D4FF?style=for-the-badge&logo=linux&logoColor=white" alt="Version v3.1.0" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-39FF14?style=for-the-badge&logo=open-source-initiative&logoColor=black" alt="MIT License" /></a>
+  <a href="https://github.com/roryrockinland/TerminalX/releases">
+  <img src="https://img.shields.io/badge/Version-v3.1.0-00D4FF?style=for-the-badge&logo=linux&logoColor=white" alt="Version v3.1.0" />
+  </a>
+  <a href="LICENSE">
+  <img src="https://img.shields.io/badge/License-MIT-39FF14?style=for-the-badge&logo=open-source-initiative&logoColor=black" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+" />
   <img src="https://img.shields.io/badge/Platform-Windows%2011%20(WSL2)%20%7C%20Linux%20%7C%20macOS-18181F?style=for-the-badge" alt="Cross Platform" />
   <img src="https://img.shields.io/badge/Language-EN%20(Default)%20%7C%20ID-FF00E5?style=for-the-badge" alt="EN/ID Switcher" />
